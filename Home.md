@@ -20,14 +20,18 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 
 ## **Part One- LED Driving Circuits**
 * Build the circuit shown in figure 1.
-* Measure and record the Actual Value of your three resistors in Table 1.
+* Measure and record the Actual Value of your three resistors in Table 2.
 * Close the switch. Measure voltages at T2 and T3 with respect to Ground (T4).
 * Open the switch. Repeat the measurements.
-* Calculate the voltage across the components (R1, LED1, and S2) and the current at LED1. 
+* Calculate the voltage across the components (R1, LED1, and S2) and the current through LED1. 
 
 <img width="99" height="249" alt="Screenshot 2026-03-02 at 8 57 12 PM" src="https://github.com/user-attachments/assets/682f8c6b-8f5c-432e-ba4e-20b8ff0aec74" />
 
 Figure 1: Circuit 1. 
+
+* Build the circuit in Figure 2 and connect point T7 to the 5VDC output and T1 to the main output
+* Measure the voltages at each test point (T2, T3, T5, and T6)
+* Calculate the voltage across the components (R1, LED1, S1, and R2) and the current through R2 and LED1 
 
 <img width="233" height="294" alt="Screenshot 2026-03-02 at 8 57 22 PM" src="https://github.com/user-attachments/assets/d5e2eb99-8a94-4fa6-b059-6dea0b48136d" />
 
