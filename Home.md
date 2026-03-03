@@ -119,6 +119,10 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 
 | **Gain (IC/IB)**  | **667**                      | **274**                       | **267**                       | **235**                        |
 
+In your lab report, create 4 graphs (I-V curve-like) showing IB, IC, Gain, and VCE vs. VT6(Voltage at T6)
+
+LED Graphs
+<img width="583" height="362" alt="Screenshot 2026-03-02 at 8 27 05 PM" src="https://github.com/user-attachments/assets/74a4e93d-2df2-463a-a860-bb41bd0ed72d" />
 
 
 # Discussion 
