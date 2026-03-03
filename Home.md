@@ -30,12 +30,16 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 Figure 1: Circuit 1. 
 
 * Build the circuit in Figure 2 and connect point T7 to the 5VDC output and T1 to the main output
-* Measure the voltages at each test point (T2, T3, T5, and T6)
-* Calculate the voltage across the components (R1, LED1, S1, and R2) and the current through R2 and LED1 
+* Measure the voltages at each test point (T2, T3, T5, and T6) for switch on and off
+* Calculate the voltage across the components (R1, LED1, S1, and R2) and the current through R2 and LED1 for switch on and off
 
 <img width="233" height="294" alt="Screenshot 2026-03-02 at 8 57 22 PM" src="https://github.com/user-attachments/assets/d5e2eb99-8a94-4fa6-b059-6dea0b48136d" />
 
 Figure 2: Circuit 2. 
+
+* Build the circuit shown in Figure 3 
+* Measure the voltages at each test point (T2, T3, T5, and T6) for a dim LED, two midpoints, and a bright LED
+* Calculate the voltage across the components (R1, LED1, S1, and R2) and the current through R2, Gain, and LED1 for a dim LED, two midpoints, and a bright LED
 
 <img width="240" height="267" alt="Screenshot 2026-03-02 at 8 58 35 PM" src="https://github.com/user-attachments/assets/9c8b42d8-976c-49c2-8f9f-8ea3892d8feb" />
 
@@ -47,6 +51,9 @@ Figure 3: Circuit 3.
 
 Figure 4: Circuit 4.
 
+* Build the circuit shown in Figure 4
+* Measure the voltages at each test point for a slow motor, midpoint 1, midpoint 2, and a fast motor (T2, T3, T5, and T6) 
+* Calculate the voltage across the components (R1, M1, and R2) and the current through R2, Gain, and M1 for each motor speed
 
 
 # Results
