@@ -23,7 +23,7 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 * Measure and record the Actual Value of your three resistors in Table 1
 * Close the switch. Measure voltages at T2 and T3 with respect to Ground (T4)
 * Open the switch. Repeat the measurements
-* Calculate the voltage across the components (R1, LED1, and S2) and the current through LED1
+* Calculate the voltage across the components (R1, LED1, and S1) and the current through LED1
 
 <img width="99" height="249" alt="Screenshot 2026-03-02 at 8 57 12 PM" src="https://github.com/user-attachments/assets/682f8c6b-8f5c-432e-ba4e-20b8ff0aec74" />
 
