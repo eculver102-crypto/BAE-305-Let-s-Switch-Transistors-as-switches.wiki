@@ -16,13 +16,23 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 * NTE 125 Diode
 * TIP31C Transistor
 
-# Methods
+# Methods and Procedures
 
+<img width="99" height="249" alt="Screenshot 2026-03-02 at 8 57 12 PM" src="https://github.com/user-attachments/assets/682f8c6b-8f5c-432e-ba4e-20b8ff0aec74" />
 
-## Test Procedures
+Figure 1: Circuit 1. 
 
-### **Part One: **
+<img width="233" height="294" alt="Screenshot 2026-03-02 at 8 57 22 PM" src="https://github.com/user-attachments/assets/d5e2eb99-8a94-4fa6-b059-6dea0b48136d" />
 
+Figure 2: Circuit 2. 
+
+<img width="240" height="267" alt="Screenshot 2026-03-02 at 8 58 35 PM" src="https://github.com/user-attachments/assets/9c8b42d8-976c-49c2-8f9f-8ea3892d8feb" />
+
+Figure 3: Circuit 3. 
+
+<img width="229" height="233" alt="Screenshot 2026-03-02 at 8 59 50 PM" src="https://github.com/user-attachments/assets/bfe3e4ae-9202-4032-aaac-840cba0bdbfc" />
+
+Figure 4: Circuit 4.
 
 
 
