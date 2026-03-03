@@ -47,13 +47,15 @@ Figure 3: Circuit 3.
 
 ## **Part Two- Motor Driving Circuit**
 
+* Build the circuit shown in Figure 4
+* Measure the voltages at each test point (T2, T3, T5, and T6) for a slow motor, midpoint 1, midpoint 2, and a fast motor 
+* Calculate the voltage across the components (R1, M1, and R2) and the current through R2, Gain, and M1 for each motor speed
+
 <img width="229" height="233" alt="Screenshot 2026-03-02 at 8 59 50 PM" src="https://github.com/user-attachments/assets/bfe3e4ae-9202-4032-aaac-840cba0bdbfc" />
 
 Figure 4: Circuit 4.
 
-* Build the circuit shown in Figure 4
-* Measure the voltages at each test point for a slow motor, midpoint 1, midpoint 2, and a fast motor (T2, T3, T5, and T6) 
-* Calculate the voltage across the components (R1, M1, and R2) and the current through R2, Gain, and M1 for each motor speed
+
 
 
 # Results
