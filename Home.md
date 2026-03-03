@@ -116,25 +116,32 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 |:------------------|:-----------------------------|:-----------------------------|:-----------------------------|:------------------------------|
 | M1 (IC)           | **80 mA** (0.20V / 2.5Ω)     | **320 mA** (0.80V / 2.5Ω)    | **760 mA** (1.90V / 2.5Ω)    | **1000 mA (1.0A)** (2.50V / 2.5Ω) |
 | R2 (IB)           | **0.12 mA** (0.12V / 988Ω)   | **1.17 mA** (1.16V / 988Ω)   | **2.85 mA** (2.82V / 988Ω)   | **4.26 mA** (4.21V / 988Ω)   |
-
 | **Gain (IC/IB)**  | **667**                      | **274**                       | **267**                       | **235**                        |
 
 In your lab report, create 4 graphs (I-V curve-like) showing IB, IC, Gain, and VCE vs. VT6(Voltage at T6)
 
 LED Graphs
+
 <img width="583" height="362" alt="Screenshot 2026-03-02 at 8 27 05 PM" src="https://github.com/user-attachments/assets/74a4e93d-2df2-463a-a860-bb41bd0ed72d" />
 
 
+Motor Graphs
+
+<img width="622" height="370" alt="Screenshot 2026-03-02 at 8 38 48 PM" src="https://github.com/user-attachments/assets/16f2f342-c356-443a-bfef-46133e1455b3" />
+
+Observations from the graphs:
+The current required for the motor is much higher than the current required for the LED. This explains why we need the transistor. This also means the gain from the motor circuit is much higher. 
+ 
+The voltage drop(VCE) across the motor is more than 7 times higher than for the LED. This shows us that higher currents result in higher voltage drops across the transistor. 
+
 # Discussion 
-**Discussion Question 1:** The current through the LED in Circuit 1 was 8.38 mA. In Circuit 2, with the transistor, the LED current was 7.96 mA. The currents are very similar. This shows that the transistor, when driven into saturation by the switch, acts much like the mechanical switch itself, allowing a similar amount of current to flow through the LED.
+**Discussion Question 1:** The current through the LED in Circuit 1 was 8.38 mA. In Circuit 2, with the transistor, the LED current was 7.96 mA. The currents are very similar. This shows that the transistor, when driven into saturation by the switch, acts very similarly to the switch itself.
 
-**VCE when LED is on:** The voltage drop across the transistor (VCE) when the LED was on was 0.014 V (T3 - T4).
+**Discussion Question 2:** Our measured VCE of 0.014V is significantly lower than the datasheet's specified maximum of 1.2V at saturation. A value this low indicates the transistor is saturated and acting as a low-resistance switch. Yes, we are operating this transistor in the saturation region.
 
-**Discussion Question 2:** My measured VCE of 0.014V is significantly lower than the datasheet's specified maximum of 1.2V at saturation. A value this low indicates the transistor is deeply saturated and acting as an excellent, low-resistance switch. Yes, we are definitely operating this transistor in the saturation region.
+**Discussion Question 3:** In the motor's "Fast" setting, the voltage drop across the transistor (VCE) was 0.15 V. This is higher than the 0.02V seen in the "Bright" LED setting, because the motor draws a much larger current, which leads to a slightly higher voltage drop even in saturation. 
 
-**Discussion Question 3:** In the "Fast Motor" setting, the voltage drop across the transistor (VCE) was 0.15 V. This is higher than the 0.02V seen in the "Bright LED" setting, because the motor draws a much larger current (1.0A vs. 7.88mA), leading to a slightly higher voltage drop even in saturation. It is still well below the 1.2V saturation limit.
-
-**Discussion Question 4:** In the "Fast Motor" setting, the current through the motor was approximately 1.0 A (1000 mA). This is over 100 times greater than the 7.96 mA used by the LED circuit. Since the switch is only rated for 200mA and 30V, it cannot support the motor directly. The current is five times higher than the switch's maximum rating. Therefore, the transistor switch is required to isolate the low-current switch from the high-current motor load.
+**Discussion Question 4:** In the motor's "Fast" setting, the current through the motor was approximately 1.0 A. This is over 100 times greater than the 7.96 mA used by the LED circuit. Since the switch is only rated for 200mA and 30V, it cannot support the motor directly. The current is five times higher than the switch's maximum rating. Therefore, the transistor switch is required to isolate the low-current switch from the high-current motor load.
 
 # Conclusion
 
