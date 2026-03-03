@@ -18,6 +18,8 @@ The primary goal of this lab was to become familiar with the operation of Bipola
 
 # Methods and Procedures
 
+## **Part One- LED Driving Circuits**
+
 <img width="99" height="249" alt="Screenshot 2026-03-02 at 8 57 12 PM" src="https://github.com/user-attachments/assets/682f8c6b-8f5c-432e-ba4e-20b8ff0aec74" />
 
 Figure 1: Circuit 1. 
@@ -29,6 +31,8 @@ Figure 2: Circuit 2.
 <img width="240" height="267" alt="Screenshot 2026-03-02 at 8 58 35 PM" src="https://github.com/user-attachments/assets/9c8b42d8-976c-49c2-8f9f-8ea3892d8feb" />
 
 Figure 3: Circuit 3. 
+
+## **Part Two- Motor Driving Circuit**
 
 <img width="229" height="233" alt="Screenshot 2026-03-02 at 8 59 50 PM" src="https://github.com/user-attachments/assets/bfe3e4ae-9202-4032-aaac-840cba0bdbfc" />
 
